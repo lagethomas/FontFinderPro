@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FontFinderPro",
+  "version": "1.0",
+  "description": "Identifique a fonte (font-family) de qualquer elemento em um site ao passar o mouse. Ative e desative o modo localizador facilmente.",
+  "author": "Thomas Marcelino <lage.thomas@gmail.com>",
+  "homepage_url": "https://wpmasters.com.br",
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["activeTab", "scripting", "storage"]
+}

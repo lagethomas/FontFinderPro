@@ -1,0 +1,104 @@
+/* css/style.css */
+
+/* Paleta de Cores Profissional: */
+/* Primária: #007bff (Azul Institucional) */
+/* Secundária: #6c757d (Cinza Neutro) */
+/* Fundo: #f8f9fa (Branco Suave) */
+/* Texto Principal: #343a40 (Cinza Escuro) */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Fundo Suave */
+    width: 300px; /* Largura padrão para um popup de extensão */
+    min-height: 200px; 
+}
+
+.container {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 180px;
+}
+
+h1 {
+    color: #007bff; /* Azul Institucional */
+    font-size: 1.4em;
+    margin-bottom: 5px;
+}
+
+.description {
+    color: #6c757d; /* Cinza Neutro */
+    font-size: 0.8em;
+    margin-bottom: 10px;
+    padding: 0 5px;
+}
+
+/* Botão */
+.button-primary {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 10px 0;
+    cursor: pointer;
+    border-radius: 5px; 
+    transition: background-color 0.3s ease;
+    width: 90%;
+}
+
+.button-primary:hover {
+    background-color: #0056b3; 
+}
+
+/* Botão de desativar (Estilo de perigo) */
+.button-danger {
+    background-color: #dc3545; /* Vermelho para desativar/parar */
+}
+.button-danger:hover {
+    background-color: #c82333;
+}
+
+/* Mensagem de Status */
+.status-message {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #343a40; 
+    background-color: #e9ecef; 
+    width: 90%;
+    font-size: 0.9em;
+}
+
+.status-active {
+    background-color: #d4edda; 
+    color: #155724; 
+}
+
+.status-inactive {
+    background-color: #f8d7da; 
+    color: #721c24; 
+}
+
+/* Rodapé */
+.footer {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #dee2e6; 
+    width: 100%;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 0.7em;
+    color: #adb5bd; 
+    margin: 0;
+}
